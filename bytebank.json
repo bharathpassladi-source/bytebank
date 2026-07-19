@@ -1,0 +1,32 @@
+{
+    "users": {
+        "bharath": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "ganesh": "b3282a2f2a28757b3a18ab833de16a9c54518c0b0cf493e3f0a7cf09386f326a"
+    },
+    "transactions": [
+        {
+            "id": 1,
+            "username": "bharath",
+            "category": "R",
+            "amount": 43434.0,
+            "type": "Expense",
+            "date": "2025-11-20 19:30:46"
+        },
+        {
+            "id": 2,
+            "username": "bharath",
+            "category": "F",
+            "amount": 222.0,
+            "type": "Expense",
+            "date": "2025-11-20 19:32:47"
+        },
+        {
+            "id": 3,
+            "username": "bharath",
+            "category": "F",
+            "amount": 555.0,
+            "type": "Expense",
+            "date": "2025-11-22 10:14:35"
+        }
+    ]
+}
